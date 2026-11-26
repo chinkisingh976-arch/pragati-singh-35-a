@@ -1,0 +1,19 @@
+<%- include('partials/header') %>
+
+<h1>Our Services</h1>
+<table>
+  <thead>
+    <tr><th>#</th><th>Service</th><th>Price (Rs.)</th></tr>
+  </thead>
+  <tbody>
+    <% services.forEach(function (service, index) { %>
+      <tr>
+        <td><%= index + 1 %></td>
+        <td><%= service.name %></td>
+        <td><%= service.price %></td>
+      </tr>
+    <% }); %>
+  </tbody>
+</table>
+
+<%- include('partials/footer') %>

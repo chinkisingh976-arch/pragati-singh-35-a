@@ -1,0 +1,17 @@
+{
+  "name": "q11",
+  "version": "1.0.0",
+  "description": "Experiment 11: Express product CRUD API with MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.1"
+  }
+}

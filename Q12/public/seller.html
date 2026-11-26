@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seller panel | MyShop</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/seller.js" defer></script>
+</head>
+<body>
+  <div id="flash" role="status" aria-live="polite"></div>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="MyShop home"><span class="brand-mark">M</span> myshop</a>
+    <nav aria-label="Seller navigation">
+      <a href="/">← Back to shop</a>
+    </nav>
+  </header>
+
+  <main class="seller-main">
+    <div class="seller-intro">
+      <p class="eyebrow">STORE MANAGEMENT</p>
+      <h1>Seller panel</h1>
+      <p class="muted">Add new products or update the collection.</p>
+    </div>
+
+    <section class="seller-form-card" aria-labelledby="formTitle">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">PRODUCT DETAILS</p>
+          <h2 id="formTitle">Add a product</h2>
+        </div>
+      </div>
+      <form id="productForm" class="seller-form">
+        <input type="hidden" id="productId">
+        <div class="form-row">
+          <div>
+            <label for="pName">Product name</label>
+            <input id="pName" maxlength="100" required>
+          </div>
+          <div>
+            <label for="pPrice">Price (₹)</label>
+            <input id="pPrice" type="number" min="0" max="1000000000" step="0.01" required>
+          </div>
+        </div>
+        <label for="pDesc">Description</label>
+        <textarea id="pDesc" rows="3" maxlength="1000" required></textarea>
+        <div class="form-row">
+          <div>
+            <label for="pStock">Stock</label>
+            <input id="pStock" type="number" min="0" step="1" required>
+          </div>
+          <div>
+            <label for="pImage">Image URL (optional)</label>
+            <input id="pImage" type="url" placeholder="https://example.com/image.jpg">
+          </div>
+        </div>
+        <div class="button-row">
+          <button id="saveButton" class="button button-dark" type="submit">Add product</button>
+          <button id="cancelButton" class="button button-light hidden" type="button">Cancel edit</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="seller-products" aria-labelledby="seller-products-title">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">YOUR CATALOG</p>
+          <h2 id="seller-products-title">All products</h2>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">ID</th><th scope="col">Product</th><th scope="col">Price</th><th scope="col">Stock</th><th scope="col">Actions</th></tr>
+          </thead>
+          <tbody id="sellerBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">Demo seller panel — changes are stored in memory until the server restarts.</footer>
+</body>
+</html>

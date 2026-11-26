@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+  margin: 0;
+  padding: 20px;
+}
+.wrapper { max-width: 950px; margin: auto; }
+h1 { text-align: center; color: #1e3a5f; }
+.search { display: flex; gap: 10px; justify-content: center; margin-bottom: 15px; }
+.search input { width: 60%; padding: 10px; font-size: 16px; }
+.search button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  background: #1e3a5f;
+  color: #fff;
+  cursor: pointer;
+}
+#status { text-align: center; font-weight: bold; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+table[hidden] { display: none; }
+th, td { padding: 10px; border: 1px solid #ccc; text-align: left; }
+th { background: #1e3a5f; color: #fff; }
+tr:nth-child(even) { background: #f7f9fc; }
+a { color: #0b66c3; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }

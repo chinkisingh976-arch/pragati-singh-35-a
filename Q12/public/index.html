@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>MyShop | Everyday finds</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/shop.js" defer></script>
+</head>
+<body>
+  <div id="flash" role="status" aria-live="polite"></div>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="MyShop home"><span class="brand-mark">M</span> myshop</a>
+    <nav aria-label="Main navigation">
+      <button type="button" data-view="products" class="active">Shop</button>
+      <button type="button" data-view="cart">Cart <span class="nav-count" id="cartCount">0</span></button>
+      <button type="button" data-view="orders">My orders</button>
+      <a href="/seller.html">Seller panel <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main class="shop-main">
+    <section id="products" class="view">
+      <div class="hero">
+        <p class="eyebrow">A LITTLE SOMETHING FOR EVERY DAY</p>
+        <h1>Good finds.<br><span>Better days.</span></h1>
+        <p>Thoughtful everyday essentials, picked just for you.</p>
+      </div>
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">THE COLLECTION</p>
+          <h2>Shop all</h2>
+        </div>
+        <span id="productCount" class="muted"></span>
+      </div>
+      <div id="productGrid" class="product-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="cart" class="view hidden">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">YOUR PICKS</p>
+          <h1>Your cart</h1>
+        </div>
+      </div>
+      <div class="checkout-layout">
+        <div id="cartItems" class="cart-list"></div>
+        <aside id="checkoutBox" class="checkout-box hidden">
+          <p class="eyebrow">CHECKOUT</p>
+          <h2>Delivery &amp; payment</h2>
+          <form id="checkoutForm">
+            <label for="custName">Full name</label>
+            <input id="custName" name="name" autocomplete="name" maxlength="100" required>
+            <label for="custAddress">Delivery address</label>
+            <textarea id="custAddress" name="address" rows="3" autocomplete="street-address" maxlength="500" required></textarea>
+            <fieldset>
+              <legend>Demo card details</legend>
+              <p class="demo-note">Simulated checkout only. Do not enter real payment details.</p>
+              <label for="cardNumber">Test card number</label>
+              <input id="cardNumber" inputmode="numeric" autocomplete="off" maxlength="19" placeholder="1234 5678 9012 3456" required>
+              <div class="form-row">
+                <div>
+                  <label for="expiry">Expiry (MM/YY)</label>
+                  <input id="expiry" inputmode="numeric" autocomplete="off" maxlength="5" placeholder="12/30" required>
+                </div>
+                <div>
+                  <label for="cvv">CVV</label>
+                  <input id="cvv" type="password" inputmode="numeric" autocomplete="off" maxlength="3" placeholder="123" required>
+                </div>
+              </div>
+            </fieldset>
+            <button id="payButton" class="button button-dark button-wide" type="submit">Pay now</button>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section id="orders" class="view hidden">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">THANK YOU FOR SHOPPING</p>
+          <h1>Successful orders</h1>
+        </div>
+      </div>
+      <div id="orderList" class="order-list"></div>
+    </section>
+  </main>
+  <footer class="site-footer">MyShop — a local e-commerce demo. Checkout is simulated, not a real payment.</footer>
+</body>
+</html>

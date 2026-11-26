@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake and Ladder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Snake &amp; Ladder</h1>
+  <div class="game">
+    <div id="board"></div>
+    <div class="panel">
+      <h3 id="turnText"></h3>
+      <div id="dice">🎲</div>
+      <button id="rollBtn">Roll Dice</button>
+      <button id="resetBtn">Restart</button>
+      <p id="message">Player 1 starts the game.</p>
+      <p class="legend">
+        <span class="token p0"></span> Player 1 (Red) &nbsp;
+        <span class="token p1"></span> Player 2 (Blue)
+      </p>
+      <p class="legend">🐍 = snake (go down) &nbsp; 🪜 = ladder (go up)</p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

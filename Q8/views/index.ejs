@@ -1,0 +1,16 @@
+<%- include('partials/header') %>
+
+<h1>Welcome to Express + EJS</h1>
+<p>This website is built using Node.js, Express and the EJS template engine.</p>
+
+<form action="/greet" method="POST">
+  <label for="name">Enter your name:</label>
+  <input id="name" type="text" name="name" required>
+  <button type="submit">Greet Me</button>
+</form>
+
+<% if (greeting) { %>
+  <p class="msg"><%= greeting %></p>
+<% } %>
+
+<%- include('partials/footer') %>

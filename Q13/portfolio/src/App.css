@@ -1,0 +1,46 @@
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Arial, sans-serif; color: #222; }
+section[id] { scroll-margin-top: 76px; }
+ 
+.navbar { position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center; background: #1f2937; color: #fff; padding: 12px 30px; z-index: 10; }
+.logo { margin: 0; }
+.navbar ul { list-style: none; display: flex; gap: 22px; margin: 0; padding: 0; }
+.navbar a { color: #fff; text-decoration: none; }
+.navbar a:hover { color: #60a5fa; }
+ 
+.hero { text-align: center; padding: 120px 20px; background: linear-gradient(135deg, #2563eb, #7c3aed); color: #fff; }
+.hero h1 { font-size: 44px; margin: 0 0 10px; }
+.hero h1 span { color: #fde68a; }
+.hero p { font-size: 22px; margin-bottom: 25px; }
+ 
+.btn { display: inline-block; background: #f59e0b; color: #111; padding: 10px 24px; border: none; border-radius: 6px; text-decoration: none; cursor: pointer; font-size: 16px; }
+.btn:hover { background: #d97706; }
+ 
+.section { padding: 60px 20px; text-align: center; max-width: 900px; margin: auto; }
+.section.alt { max-width: none; background: #f3f4f6; }
+.section h2 { font-size: 30px; margin-top: 0; }
+ 
+.skill-list { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.skill { background: #2563eb; color: #fff; padding: 8px 18px; border-radius: 20px; }
+ 
+.project-list { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+.project-card { background: #fff; width: 260px; padding: 18px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15); text-align: left; }
+.project-card small { color: #2563eb; }
+ 
+.contact-form { display: flex; flex-direction: column; gap: 12px; max-width: 450px; margin: auto; text-align: left; }
+.contact-form label { font-weight: 600; }
+.contact-form input, .contact-form textarea { width: 100%; padding: 10px; font-size: 15px; }
+.contact-form input:focus, .contact-form textarea:focus, .navbar a:focus-visible, .btn:focus-visible { outline: 3px solid #60a5fa; outline-offset: 3px; }
+.success { color: green; font-weight: bold; }
+ 
+.footer { text-align: center; background: #1f2937; color: #fff; padding: 18px; }
+
+@media (max-width: 640px) {
+  .navbar { align-items: flex-start; flex-direction: column; gap: 12px; padding: 14px 18px; }
+  .navbar ul { width: 100%; flex-wrap: wrap; gap: 10px 16px; }
+  .hero { padding: 86px 18px; }
+  .hero h1 { font-size: clamp(32px, 8vw, 44px); }
+  .section { padding: 46px 18px; }
+  .project-card { width: min(100%, 360px); }
+  .contact-form .btn { align-self: flex-start; }
+}

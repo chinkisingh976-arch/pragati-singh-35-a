@@ -1,0 +1,15 @@
+<%- include('partials/header') %>
+
+<h1>Received Messages</h1>
+<% if (messages.length === 0) { %>
+  <p>No messages yet.</p>
+<% } else { %>
+  <% messages.forEach(function (message) { %>
+    <div class="card">
+      <b><%= message.name %></b> (<%= message.email %>)
+      <p><%= message.message %></p>
+    </div>
+  <% }); %>
+<% } %>
+
+<%- include('partials/footer') %>

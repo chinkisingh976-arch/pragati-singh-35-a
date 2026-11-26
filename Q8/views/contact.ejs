@@ -1,0 +1,12 @@
+<%- include('partials/header') %>
+
+<h1>Contact Us</h1>
+<form action="/contact" method="POST">
+  <p><input type="text" name="name" placeholder="Your name" required></p>
+  <p><input type="email" name="email" placeholder="Your email" required></p>
+  <p><textarea name="message" rows="5" placeholder="Your message" required></textarea></p>
+  <button type="submit">Send</button>
+</form>
+
+<%- include('partials/footer') %>
+~

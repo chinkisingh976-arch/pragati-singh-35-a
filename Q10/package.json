@@ -1,0 +1,16 @@
+{
+  "name": "q10",
+  "version": "1.0.0",
+  "description": "Experiment 10: Express product API with client-side rendering",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
